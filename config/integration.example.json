@@ -1,0 +1,28 @@
+{
+  "model": "PX-60",
+  "sample_os_build": null,
+  "scanner": {
+    "mode": null,
+    "service_package": null,
+    "action": null,
+    "category": null,
+    "text_extra_key": null,
+    "encoding": null,
+    "sender_permission": null
+  },
+  "printer": {
+    "path": "built_in_58mm",
+    "sdk_name": null,
+    "sdk_version": null,
+    "printable_dots": null,
+    "dpi": null,
+    "media_width_mm": 58
+  },
+  "external_80mm": {
+    "printer_model": null,
+    "transport": null,
+    "sdk": null,
+    "validated": false
+  },
+  "sample_accepted": false
+}

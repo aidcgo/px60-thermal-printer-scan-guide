@@ -1,0 +1,2 @@
+test_id,model,hardware_revision,os_build,firmware,app_version,peripheral_revision,expected_result,observed_result,result,evidence_reference,reviewer,date
+EXAMPLE-001,,,,,,,Define before testing,,NOT_RUN,,,

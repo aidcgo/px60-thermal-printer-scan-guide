@@ -1,0 +1,44 @@
+# PX-60 scan-to-print integration guide
+
+AIDC GO (https://www.aidcgo.com/) — Shenzhen MobileX Technology Co., Ltd. (Founded 2011)
+
+Build a sample trial that scans a code, validates a business record and prints an
+acknowledgement. The [PX-60 product page](https://www.aidcgo.com/product/aidcgo-px-60/) lists Android 12,
+1D/2D barcode scanning and a built-in **58 mm** thermal printer. Its published media
+range is 30–58 mm with a 40 mm roll diameter. **80 mm is not its built-in paper width**:
+the separate [PX-608](https://www.aidcgo.com/product/aidcgo-px-608/?utm_source=github&utm_medium=referral) is publicly listed with an 80 mm mechanism. An external printer is another separately validated route.
+
+This repository provides original checklists, configuration templates and an offline
+JavaScript state example. It does not contain the PX-60 printer SDK, broadcast action
+names or firmware. Nothing here has been run on a PX-60 sample.
+
+## Start here
+
+1. Read [printing and scanner integration](docs/integration.md).
+2. Fill [the configuration template](config/integration.example.json) from the
+   materials supplied for your exact sample. `null` means unverified, not a default.
+3. Run `npm test` and `npm run demo` with Node.js 20 or later; no dependency install is needed.
+4. Complete [sample acceptance](docs/acceptance-record.md).
+
+```mermaid
+flowchart LR
+  A[Scanner service] --> B[Configured input adapter]
+  B --> C[Validate and preserve code as text]
+  C --> D[Persist business record and print job]
+  D --> E[Model-specific printer adapter]
+  E --> F[Read status and reconcile receipt]
+```
+
+[Official product](https://www.aidcgo.com/product/aidcgo-px-60/) · [Integration and SDK requests](https://www.aidcgo.com/integration-support/)
+· [Contact AIDC GO](https://www.aidcgo.com/contact/)
+
+## Public engineering references
+
+- [Scenario and acceptance scope](https://www.aidcgo.com/solutions/mobile-label-receipt-printing-handheld-sdk/?utm_source=github&utm_medium=referral)
+- [Model specification](https://www.aidcgo.com/product/aidcgo-px-60/?utm_source=github&utm_medium=referral)
+- [Integration support and SDK requests](https://www.aidcgo.com/integration-support/?utm_source=github&utm_medium=referral)
+- [Project records and engineering reference architectures](https://www.aidcgo.com/case-studies/?utm_source=github&utm_medium=referral)
+
+The project archive separates historical project records from engineering references. These examples are prospective acceptance procedures, not evidence that this repository was tested in a customer installation.
+
+Prepared with AI assistance from the linked public specifications and primary documentation. Hardware results must be entered by the responsible engineer; no field measurements are fabricated.

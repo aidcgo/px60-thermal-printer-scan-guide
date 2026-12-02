@@ -1,0 +1,17 @@
+.env
+.env.*
+node_modules/
+vendor/
+private/
+evidence/
+*.pdf
+*.zip
+*.apk
+*.aar
+*.jar
+*.keystore
+*.pem
+*.key
+*.log
+*.csv
+!templates/*.csv

@@ -1,0 +1,15 @@
+{
+  "name": "px60-thermal-printer-scan-guide",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "PX-60 scan-to-print integration guide; generic public example, not a vendor SDK",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
