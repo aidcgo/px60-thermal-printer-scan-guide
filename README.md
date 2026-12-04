@@ -32,6 +32,16 @@ flowchart LR
 [Official product](https://www.aidcgo.com/product/aidcgo-px-60/) · [Integration and SDK requests](https://www.aidcgo.com/integration-support/)
 · [Contact AIDC GO](https://www.aidcgo.com/contact/)
 
+## PX-60 exterior and paper exit
+
+Identify the paper path and screen on the front and the camera area on the rear. The drawing gives the nominal enclosure dimensions for initial accessory selection.
+
+### PX-60
+
+[![PX-60 front and rear, built-in printer and touchscreen](assets/px-60-front-rear.webp)](assets/px-60-front-rear.svg)
+
+[PX-60 published specifications](https://www.aidcgo.com/product/aidcgo-px-60/)
+
 ## Public engineering references
 
 - [Scenario and acceptance scope](https://www.aidcgo.com/solutions/mobile-label-receipt-printing-handheld-sdk/?utm_source=github&utm_medium=referral)
