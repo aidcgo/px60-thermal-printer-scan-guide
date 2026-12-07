@@ -58,3 +58,7 @@ Prepared with AI assistance from the linked public specifications and primary do
 1. **Compact 58 mm scan and print.** Start with the [55-second PX-60 scan-to-print bench video](https://www.aidcgo.com/product/aidcgo-px-60/#scan-print-bench-test). Use your own longest record to check the line breaks and rescan the physical output.
 2. **An 80 mm service ticket.** Bring the receipt or adhesive label to the PX-608 trial when width is the binding constraint. Reading a nearby inventory tag and encoding the inlay in the label you issue are separate requirements.
 3. **A label template or a serialized inlay.** For a 2-inch or 4-inch head, ZPL/CPCL/TSPL migration or optional UHF label writing, select the head and regional encoder from the [PX-388 product specification](https://www.aidcgo.com/product/aidcgo-px-388/). Compare the [all-in-one workflow](https://www.aidcgo.com/solutions/all-in-one-handheld-label-uhf-rfid-printer/) and run the [stock, template and independent EPC checklist](https://github.com/aidcgo/px388-handheld-zpl-uhf-rfid-printer-checklist) with the intended roll.
+
+## Check whether you need a peeler
+
+If your trial also requires roll loading and one-at-a-time label dispensing, use the [PX-388 peeler setup video](https://www.aidcgo.com/product/aidcgo-px-388/#px388-setup-video) to define a separate dispensing test.
